@@ -1,0 +1,44 @@
+
+body {
+    font-family: "Great Vibes", cursive;
+    font-size: 140%;
+    background-color: rgb(255, 177, 74);
+    margin: 10x;
+    padding: 0px;
+}
+
+.titulo{
+    width:max-content;
+    padding: 8px 16px 8px 16px;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+}
+
+.lista{
+    background-color:rgb(255, 203, 135);
+    width:max-content;
+    height:max-content;
+    border-radius: 30px;
+    border: rgb(102, 69, 52) 5px solid;
+    padding: 8px 16px 8px 16px;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+}
+
+.titulo_lista{
+    font-size: 30px;
+}
+
+.Bloco_Texto{
+        background-color: rgb(255, 192, 110);
+        width:max-content;
+        height:max-content;
+        border-radius: 30px;
+        border: rgb(102, 69, 52) 5px solid;
+        padding: 8px 16px 8px 16px;
+        margin: 0 auto;
+        margin-bottom: 1rem;
+}
+
+
+
